@@ -20,8 +20,7 @@ The repository owns the Merchant Copilot monorepo:
 .
 ├── client/   # React app
 ├── server/   # Express API + Firebase / Cloud Function entrypoints
-├── scripts/  # build and hosting helpers
-└── docs/     # project notes
+└── scripts/  # build and hosting helpers
 ```
 
 ## Prerequisites
@@ -33,8 +32,8 @@ The repository owns the Merchant Copilot monorepo:
 
 Server and client env vars use separate templates:
 
-- Root server template: [`.env.example`](/Users/shejacker/renaiss-demo-main/.env.example)
-- Client template: [`client/.env.example`](/Users/shejacker/renaiss-demo-main/client/.env.example)
+- Root server template: [`.env.example`](.env.example)
+- Client template: [`client/.env.example`](client/.env.example)
 
 Setup:
 
@@ -140,9 +139,9 @@ Mounted under both `/api` and `/merchant/api`.
 
 Current entrypoints:
 
-- [`server/app.js`](/Users/shejacker/renaiss-demo-main/server/app.js): pure Express app
-- [`server/index.js`](/Users/shejacker/renaiss-demo-main/server/index.js): Firebase Functions entry
-- [`server/function.js`](/Users/shejacker/renaiss-demo-main/server/function.js): Functions Framework / gcloud entry
+- [`server/app.js`](server/app.js): pure Express app
+- [`server/index.js`](server/index.js): Firebase Functions entry
+- [`server/function.js`](server/function.js): Functions Framework / gcloud entry
 
 Merchant hosting deploy command:
 
